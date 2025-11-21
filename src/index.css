@@ -1,0 +1,133 @@
+@import url("https://fonts.googleapis.com/css2?family=Zain:ital,wght@0,200;0,300;0,400;0,700;0,800;0,900;1,300;1,400&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Nanum+Myeongjo&family=Zain:ital,wght@0,200;0,300;0,400;0,700;0,800;0,900;1,300;1,400&display=swap");
+:root {
+  --theme-color: hsl(69, 28%, 77%);
+}
+h2,
+h3,
+h4,
+h5 {
+  font-family: "Nanum Myeongjo";
+  font-weight: 800;
+  font-size: xx-large;
+  text-align: start;
+}
+h1 {
+  font-family: "Nanum Myeongjo";
+  font-size: 4rem;
+  font-weight: 200;
+  margin-block: 0.2em;
+}
+header {
+  padding-block: 0.5em;
+  background-color: var(--theme-color);
+}
+
+html {
+  font-family: "Zain";
+}
+
+button {
+  font-family: inherit;
+  padding-inline: 2em;
+}
+
+button:hover {
+  background-color: hsla(from var(--theme-color) h s l / 50%);
+}
+button:active {
+  background-color: hsla(from var(--theme-color) h s l / 80%);
+}
+
+.book-results-container ul {
+  padding-inline-start: unset;
+}
+li {
+  list-style: none;
+}
+
+button,
+input {
+  border-radius: 0.5em;
+}
+
+input[type="text"] + button {
+  margin-inline-start: 0.5em;
+}
+.visually-hidden {
+  width: 1px;
+  height: 1px;
+  clip-path: inset(100%);
+  overflow: hidden;
+  position: absolute;
+}
+.valid {
+  border-color: var(--theme-color);
+}
+input[type="text"]:not(.valid) {
+  border-color: red;
+}
+.book-result {
+  display: grid;
+  grid-template-rows: auto auto auto;
+  border-style: dashed;
+  border-radius: 1em;
+  line-height: 2em;
+  vertical-align: middle;
+  padding-inline: 2em;
+  padding-block: 1em;
+  background-color: hsl(from var(--theme-color) h s l / 40%);
+}
+.book-result + .book-result {
+  margin-block-start: 1em;
+}
+.book-result .book-details {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  font-size: 1.5em;
+  gap: 2em;
+  flex-direction: row;
+}
+
+.wrapped {
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: pre-wrap;
+}
+
+.book-result :has(.wrapped) {
+  grid-row: 2;
+  grid-column: 1 / -1;
+}
+div.pit {
+  width: 300px;
+  height: 300px;
+  border: solid 1px black;
+  position: relative;
+}
+div.ball {
+  width: 20px;
+  height: 20px;
+  border-radius: 10px;
+  background-color: blue;
+  position: absolute;
+}
+.switches {
+  display: flex;
+  flex-direction: row;
+}
+#search-form {
+  display: flex;
+  block-size: 3em;
+  inline-size: 5em;
+  min-inline-size: 50%;
+  flex-direction: row;
+}
+ul.validation-error {
+  color: red
+}
+input[type="text"] {
+  padding-inline: 1em;
+  padding-block: 0.5em;
+}
